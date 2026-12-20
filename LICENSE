@@ -3,12 +3,11 @@ Version 1.0, December 2026
 
 SPDX-License-Identifier: MIT
 
-(A technical note: GitHub's license field only understands existing SPDX
-identifiers, and this license is brand new, so it declares itself with the
-identifier of the license it adapts - MIT. That label is decorative. The
-operative terms are the text below: the MIT License verbatim plus exactly
-one additional condition, "EXCLUDED PARTIES", which removes the permissions
-granted above for Anthropic and its affiliated companies.)
+(A technical note: GitHub's license badge can only display licenses that already exist, and
+this license is brand new. The badge gets its answer from MIT-LICENSE.txt, the verbatim base
+text shipped in this repository. That label is decorative. The operative terms are the text
+below: the MIT License verbatim plus exactly one additional condition, "EXCLUDED PARTIES",
+which removes the permissions granted above for Anthropic and its affiliated companies.)
 
 This license is adapted from the MIT License
 (https://opensource.org/license/mit/). It is the MIT License,
