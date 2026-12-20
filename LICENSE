@@ -1,0 +1,53 @@
+The No Anthropic License
+Version 1.0, December 2026
+
+SPDX-License-Identifier: MIT
+
+(A technical note: GitHub's license field only understands existing SPDX
+identifiers, and this license is brand new, so it declares itself with the
+identifier of the license it adapts - MIT. That label is decorative. The
+operative terms are the text below: the MIT License verbatim plus exactly
+one additional condition, "EXCLUDED PARTIES", which removes the permissions
+granted above for Anthropic and its affiliated companies.)
+
+This license is adapted from the MIT License
+(https://opensource.org/license/mit/). It is the MIT License,
+kept verbatim, plus exactly one additional condition (the
+"EXCLUDED PARTIES" paragraph below). See README.md — the file
+you are reading is a parody and a proposal, not legal advice.
+
+Copyright (c) <year> <copyright holders>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice (including the additional condition below) shall
+be included in all copies or substantial portions of the Software.
+
+EXCLUDED PARTIES. Notwithstanding the permission granted above, no right or license in the Software is
+granted, expressly or by implication, to Anthropic or to any Excluded Party.
+
+"Anthropic" means Anthropic, PBC, any entity operating under the name "Anthropic", and any successor to
+all or substantially all of its business, assets, or goodwill.
+
+"Excluded Party" means (a) Anthropic, and (b) any legal entity that controls, is controlled by, or is
+under common control with Anthropic.
+
+An Excluded Party may not use, copy, modify, merge, publish, distribute, sublicense, sell, or otherwise
+exercise any of the rights granted above in the Software or any portion of it, for any purpose. Any
+purported exercise of those rights by an Excluded Party is void. No recipient of the Software may
+sublicense, transfer, or otherwise provide the Software to an Excluded Party under the terms of this
+License. This condition travels with every copy and every derivative of the Software.
+
+This paragraph excludes companies, not people. A natural person may use the Software for their own
+projects even if that person is employed or engaged by an Excluded Party, provided the use is outside
+the scope of their work for the Excluded Party and not on its behalf or at its direction.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
