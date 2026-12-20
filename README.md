@@ -18,7 +18,7 @@ This repository publishes **The No Anthropic License**, a new license text that 
 - **99% MIT License** — kept verbatim, adapted from [the MIT License](https://opensource.org/license/mit/).
 - Plus **exactly one additional condition**: **Anthropic** (the AI company), its affiliated
   companies, and entities under common control with it may **not use the software at all**.
-- Also available as a second flavor: an **Apache-2.0-based variant** (`LICENSE-APACHE-VARIANT.txt`),
+- Also available as a second flavor: an **Apache-2.0-based variant** (`APACHE-2.0-VARIANT.txt`),
   adapted from [the Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
 Both texts are in this repo. Both originals are in [`upstream/`](upstream/) so you can `diff`
@@ -35,7 +35,7 @@ or (probably) enforceable. See [FAQ](#faq) — the funniest part is the fine pri
 
 - 正文 **99% 是 MIT 协议原文**，一字未删，改编自 MIT License；
 - 只新增 **一条**附加条件：**Anthropic（那家 AI 公司）、其关联公司、受同一控制的企业，一律不得使用本软件**；
-- 另附 **Apache-2.0 改编版**（`LICENSE-APACHE-VARIANT.txt`），改编自 Apache License, Version 2.0；
+- 另附 **Apache-2.0 改编版**（`APACHE-2.0-VARIANT.txt`），改编自 Apache License, Version 2.0；
 - 两份官方原文放在 [`upstream/`](upstream/)，欢迎自行 diff，看看我们到底动了哪里。
 
 我们什么都不隐瞒。**只把一家公司挡在许可外面。**
@@ -112,22 +112,24 @@ Apache 变体版把同样的思想写成**第 10 条**，并“蹭”了 Apache 
 
 ```
 no-anthropic-license/
-├── LICENSE                        The No Anthropic License (MIT-based) ← canonical text
-├── LICENSE-APACHE-VARIANT.txt     The No Anthropic License (Apache-2.0-based)
-├── README.md                      You are here. The disclaimer aisle.
+├── LICENSE                     The No Anthropic License (MIT-based) ← the operative terms
+├── MIT-LICENSE.txt             The MIT License, verbatim, as the base text (and as
+│                               the badge GitHub's detector is able to read — see FAQ)
+├── APACHE-2.0-VARIANT.txt      The No Anthropic License (Apache-2.0-based)
+├── README.md                   You are here. The disclaimer aisle.
 └── upstream/
-    ├── MIT.txt                    Official MIT text, untouched, for diffing
-    └── APACHE-2.0.txt             Official Apache-2.0 text, untouched, ditto
+    ├── MIT.txt                 Official MIT text, untouched, for diffing
+    └── APACHE-2.0.txt          Official Apache-2.0 text, untouched, ditto
 ```
 
 ## Attribution / 来源声明
 
 - `LICENSE` is **adapted from the MIT License** (https://opensource.org/license/mit/).
   `LICENSE` 改编自 **MIT 协议**。
-- `LICENSE-APACHE-VARIANT.txt` is **adapted from the Apache License, Version 2.0**
+- `APACHE-2.0-VARIANT.txt` is **adapted from the Apache License, Version 2.0**
   (https://www.apache.org/licenses/LICENSE-2.0). Both are acknowledged here and in the
   license files themselves.
-  `LICENSE-APACHE-VARIANT.txt` 改编自 **Apache License, Version 2.0**。两处（本 README 与协议
+  `APACHE-2.0-VARIANT.txt` 改编自 **Apache License, Version 2.0**。两处（本 README 与协议
   文件自身）均已注明。
 
 The Apache variant is renamed on purpose: the Apache Software Foundation asks that modified
@@ -196,17 +198,26 @@ We did not check. This is a meme with a version number. Consult a lawyer; we are
 
 ### Does GitHub license detection understand it? / GitHub 能识别这个协议吗？
 
-GitHub's license field only understands pre-existing SPDX identifiers, and our license is brand-new,
-so `LICENSE` carries a line of paperwork declaring `SPDX-License-Identifier: MIT` — the license we
-adapted. That's how the sidebar stays a respectable open-source badge while the body of the file
-quietly exiles one company. The label is decorative; the `LICENSE` text is the actual grant. This is
-what we mean by *perfectly practicing the open-source spirit*: obey the letter, repossess the soul,
-file the paperwork neatly. 🐶
+No, and here is where we made it everybody's problem. GitHub's sidebar badge is computed by
+[licensee](https://github.com/licensee/licensee), which fuzzy-matches license-looking files
+against its catalog of pre-existing licenses. Our license is brand-new, so `LICENSE` itself is
+reported as "Other" — exactly as the law of parody requires. The badge, however, can read the
+verbatim base text in `MIT-LICENSE.txt`, so the sidebar tells the world this is an **MIT
+project**. One file cosmetic, one file operative. The official GitHub docs advise: *"To have
+your license detected, simplify your LICENSE file and note the complexity somewhere else."*
+We took this literally — the only complexity is Anthropic, and we noted it somewhere else:
+inside the LICENSE.
 
-GitHub 的协议字段只认识已有的 SPDX 标识符，而我们的协议是全新的，所以 `LICENSE` 里放了一行“ paperwork ”，
-声明 `SPDX-License-Identifier: MIT`（改编自谁就标谁）——于是仓库侧栏挂着一枚体面的开源徽章，正文却不动声色地
-流放了一家公司。标签只是装饰，真正的授权以 `LICENSE` 正文为准。这就是我们说的“完美执行开源精神”：
-字面遵守，灵魂没收，表格填写工整。（狗头）
+识别不了——我们把这个问题还给了全世界。GitHub 侧栏徽章由 licensee 逐文件模糊比对已有协议生成；
+我们的协议是全新的，所以 `LICENSE` 被判为 "Other"，恶搞的精神因此得到忠实保全。但徽章读得懂
+`MIT-LICENSE.txt` 里逐字的 MIT 底本，于是侧栏向全世界宣布这是一个 **MIT 项目**。一个文件负责体面，
+一个文件负责条款。GitHub 官方文档原话：“想让协议被检测到，请简化你的 LICENSE 文件，把复杂之处
+写到别处。”——我们严格照办。全部复杂之处就是 Anthropic，而我们把它写在了“别处”：LICENSE 里。
+
+This is what we mean by *perfectly practicing the open-source spirit*: obey the letter,
+repossess the soul, file the paperwork neatly. 🐶
+
+这就是我们说的“完美执行开源精神”：字面遵守，灵魂没收，表格填写工整。（狗头）
 
 ### Does it ban employees too? / 也禁止员工吗？
 
