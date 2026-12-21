@@ -5,20 +5,23 @@
       Adapted from the Apache License, Version 2.0
              (http://www.apache.org/licenses/).
 
-   This is NOT the Apache License and is not approved or endorsed
-    by the Apache Software Foundation, which asks that modified
-   licenses not be named after it. (Convenient. We complied, and
-      then banned one company. Balance.)
+   This document is not the Apache License. It is not approved or
+   endorsed by the Apache Software Foundation, and, following the
+   ASF's guidance for modified versions of its license, it is
+   published under a different name.
 
-   What was changed from the original text, and nothing else was:
+   Differences from the Apache License, Version 2.0 - and there
+   are no others:
+
      - this title block;
      - Section 1, definition of "License": "Sections 1 through 9"
-       is now "Sections 1 through 10";
-     - Section 10, new, one additional condition;
-     - the Appendix, retitled and re-pointed at this license.
+       now reads "Sections 1 through 10";
+     - Section 10 ("Additional Condition: Excluded Parties") is
+       new and adds exactly one condition;
+     - the Appendix is retitled and re-pointed at this license.
 
-   See README.md - this file is a parody and a proposal,
-   not legal advice.
+   The verbatim original Apache-2.0 text is included in this
+   repository (upstream/APACHE-2.0.txt) for comparison.
 
    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
