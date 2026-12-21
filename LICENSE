@@ -1,19 +1,13 @@
 The No Anthropic License
 Version 1.0, December 2026
 
-SPDX-License-Identifier: MIT
-
-(A technical note: GitHub's license badge can only display licenses that already exist, and
-this license is brand new. The badge gets its answer from MIT-LICENSE.txt, the verbatim base
-text shipped in this repository. That label is decorative. The operative terms are the text
-below: the MIT License verbatim plus exactly one additional condition, "EXCLUDED PARTIES",
-which removes the permissions granted above for Anthropic and its affiliated companies.)
-
-This license is adapted from the MIT License
-(https://opensource.org/license/mit/). It is the MIT License,
-kept verbatim, plus exactly one additional condition (the
-"EXCLUDED PARTIES" paragraph below). See README.md — the file
-you are reading is a parody and a proposal, not legal advice.
+This license is an adaptation of the MIT License
+(https://opensource.org/license/mit/). The MIT text below is
+reproduced verbatim; the adaptation consists of exactly one
+additional condition, the "EXCLUDED PARTIES" paragraph. The
+verbatim MIT base text and the official MIT and Apache-2.0
+texts are included in this repository (MIT-LICENSE.txt and
+upstream/) for comparison.
 
 Copyright (c) <year> <copyright holders>
 
